@@ -5,7 +5,7 @@
   },
   "dependencies": {
     "@types/node": "^26.6.11",
-    "@xmtp/agent-sdk": "^2.3.1",
+    "@xmtp/agent-sdk": "^8.0.0",
     "canvas": "^3.2.3",
     "dotenv-defaults": "^6.0.0",
     "pinata": "^2.7.0",
